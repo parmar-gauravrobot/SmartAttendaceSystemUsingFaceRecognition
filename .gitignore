@@ -1,0 +1,21 @@
+venv/
+.env
+__pycache__/
+*.pyc
+
+# IDE specific (optional)
+.idea/
+.vscode/
+
+# OS specific (optional)
+.DS_Store
+Thumbs.db
+
+# Dependencies
+*.whl
+
+# Large Model Files
+models/  # <-- ADD THIS LINE
+
+# Flask Session Files
+flask_session/ # <-- ADD THIS LINEgit add .gitignore

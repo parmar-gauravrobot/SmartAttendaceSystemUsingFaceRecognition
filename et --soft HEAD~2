@@ -1,0 +1,23 @@
+[33mcommit ca3d2714913b17bd0daa5094824e0583e52e8a44[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m
+Author: parmar-gauravrobot <gr38243@.com>
+Date:   Thu Oct 30 10:40:28 2025 +0530
+
+    Stop tracking models/ directory
+
+[33mcommit f1e56b7a1bef460116a135cbb531bd34293f8ede[m
+Author: parmar-gauravrobot <gr38243@.com>
+Date:   Thu Oct 30 10:38:26 2025 +0530
+
+    Update .gitignore to ignore models and flask_session
+
+[33mcommit e1b85e6657dc410a12ed31b61f36cd12ed67c8d6[m
+Author: parmar-gauravrobot <gr38243@.com>
+Date:   Wed Oct 29 12:07:00 2025 +0530
+
+    Update .gitignore and add README
+
+[33mcommit 5ec0875f6fe11a8a5adcac3bf68453fdd46195b0[m
+Author: parmar-gauravrobot <gr38243@.com>
+Date:   Wed Oct 29 11:53:14 2025 +0530
+
+    Initial commit of Smart Attendance System
